@@ -234,3 +234,18 @@ a:hover {
         padding: 1.25rem;
     }
 }
+
+/* Artist Photos and Album Covers */
+.catalog-card .artist-photo {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center 30%;
+}
+
+.catalog-card .album-cover {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+}

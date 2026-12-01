@@ -35,6 +35,8 @@ document.addEventListener('DOMContentLoaded', () => {
             const entries = [
                 ['Kendrick Lamar', 'artists.html'],
                 ['SZA', 'artists.html'],
+                ['J. Cole', 'artists.html'],
+                ['2014 Forest Hills Drive', 'albums.html'],
                 ['The Weeknd', 'artists.html'],
                 ['DAMN.', 'albums.html'],
                 ['SOS', 'albums.html'],
