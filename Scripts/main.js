@@ -1,4 +1,4 @@
-d
+// <!-- DEVELOPER: Tyler Johnson, IS117-001, Fall 2026 -->
 document.addEventListener('DOMContentLoaded', () => {
     //Contact Form
     const form = document.getElementById('contact-form');
